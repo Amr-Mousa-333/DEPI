@@ -1,0 +1,104 @@
+html, body{
+    display: grid;
+    height: 100%;
+    place-items: center;
+}
+.content{
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;;
+    top: 50%;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+.title{
+    line-height: 50px;
+    border-radius: 20px 5px 0px 0px;
+    background: linear-gradient(-135deg , #c850c0 , #4158d0);
+    color: white;
+    -webkit-border-radius: 20px 5px 0px 0px;
+    -moz-border-radius: 20px 5px 0px 0px;
+    -ms-border-radius: 20px 5px 0px 0px;
+    -o-border-radius: 20px 5px 0px 0px;
+}
+.form{
+    padding: 10px;
+}
+.form .filed{
+    position: relative;
+    height: 50px;
+    width: 100%;
+    margin-top: 20px;
+}
+.form .filed input {
+    height: 100%;
+    width: 100%;
+    border-radius:25px;
+    -webkit-border-radius:25px;
+    -moz-border-radius:25px;
+    -ms-border-radius:25px;
+    -o-border-radius:25px;
+    outline: none;
+    border: 1px solid lightgray;
+}
+.form .filed label {
+    position: absolute;
+    top: 50% ;
+    left: 20px ;
+    transform: translateY( 50%) ;
+    -webkit-transform: translateY( 50%) ;
+    -moz-transform: translateY( 50%) ;
+    -ms-transform: translateY( 50%) ;
+    -o-transform: translateY( 50%) ;
+    pointer-events: none;
+    transition: all .3 ease;
+    -webkit-transition: all .3 ease;
+    -moz-transition: all .3 ease;
+    -ms-transition: all .3 ease;
+    -o-transition: all .3 ease;
+}
+.form .filed input:focus ~ label {
+    top: 0%;
+    transform:translateY( -50%) ;
+    -webkit-transform:translateY( -50%) ;
+    -moz-transform:translateY( -50%) ;
+    -ms-transform:translateY( -50%) ;
+    -o-transform:translateY( -50%) ;
+}
+.forgett{
+    display: flex;
+    flex-direction: row;
+    /* justify-content:space-around */
+}
+.forgett label  , a{
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: 600;
+}
+.forgett a {
+    margin-left: 90px;
+}
+.btn button{
+    min-width: 80%;
+    height: 50px;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+    outline: none;
+    margin-top: 20px;
+    color: white;
+    background: linear-gradient(-135deg , #c850c0 , #4158d0);
+    font-weight: 700;
+    font-size: 20px;
+}
+.lastinfo{
+    font-size: 18px;
+    justify-content: space-around;
+}
