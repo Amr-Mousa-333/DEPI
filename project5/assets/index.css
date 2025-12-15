@@ -1,0 +1,107 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: aquamarine;
+}
+.container{
+    width: 500px;
+    height: 400px;
+    background-color: rgb(255, 255, 255);
+    margin-top: 300px;
+    margin-left: 100px;
+    border: 2px solid none;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+    box-shadow: 20px;
+}
+
+.container .main-title {
+    font-family: 'Gill Sans', 'Gill Sans MT';
+    font-size: 25px;
+    margin-left: 10px;
+    font-weight: 500;
+    padding: 30px;
+}
+
+.content .list
+{   width: 15%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-left: 55px;
+    justify-content: flex-start;
+}
+.content .list label {
+    margin-top: 40px;
+    width: 100%;
+    text-align: center;
+}
+.content .list label:hover {
+    background-color: blue;
+    color: #FFF;
+    border: none;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    height: 30px;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10px;
+    cursor: pointer;
+}
+input[type="radio"] {
+    display: none;
+}
+
+.show-title {
+    display: none;
+}
+/* #home:checked ~ .info-content {
+    display: block;
+}
+.info-content .show-title {
+  display: none;
+}
+
+#home:checked ~ .info-content .show-title:nth-child(1) {
+  display: block;
+}
+#blog:checked ~ .info-content .show-title:nth-child(2) {
+  display: block;
+}
+#help:checked ~ .info-content .show-title:nth-child(3) {
+  display: block;
+}
+#code:checked ~ .info-content .show-title:nth-child(4) {
+  display: block;
+}
+#About:checked ~ .info-content .show-title:nth-child(5) {
+  display: block;
+}
+
+.content .list label.home:hover ~ .info-content .show-title.home {
+  display: block;
+}
+.content .list label.blog:hover ~ .info-content .show-title.blog {
+  display: block;
+}
+.content .list label.help:hover ~ .info-content .show-title.help {
+  display: block;
+}
+.content .list label.code:hover ~ .info-content .show-title.code {
+  display: block;
+}
+.content .list label.About:hover  {
+  .Aboutt{
+    display: block;
+  }
+} */
+/* Hover على تب About */
+.content .list label.About:hover ~ .info-content .show-title.aboutt {
+  display: block;
+}
